@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me - John Cedie Rocapor</title>
+  <link rel="stylesheet" href="RocaporStyle.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- PARTICLE BACKGROUND -->
+  <div class="particles"></div>
+
+  <!-- ABOUT ME SECTION -->
+  <section class="about-section">
+    <div class="about-container">
+
+      <!-- LEFT: PROFILE PICTURE -->
+      <div class="about-left">
+        <img src="Picture/Valdez.jpg" alt="John Cedie Rocapor" class="about-img">
+      </div>
+
+      <!-- RIGHT: INFO -->
+      <div class="about-right">
+        <p><strong>Member</strong></p>
+        <h1>Myco Vamery</h1>
+        
+        <div class="info-box interactive">
+  <h2 onclick="toggleContent('intro')">About Me ▼</h2>
+  <div class="info-content" id="intro">
+    <p>I’m the type of person who enjoys learning new things, especially when it comes to computers. I like fixing simple problems, organizing files, and using Microsoft Office for school tasks or personal projects. I also spend my time trying out new dishes in the kitchen, because cooking helps me relax and be creative in my own way.</p>
+  </div>
+</div>
+
+<!-- SKILLS BOX -->
+<div class="info-box interactive">
+  <h2 onclick="toggleContent('skills')">My Skills ▼</h2>
+  <div class="info-content" id="skills">
+    <ul>
+      <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+      <li>Computer </li>
+      <li>Troubleshooting</li>
+      <li>Cooking</li>
+    </ul>
+  </div>
+</div>
+
+       
+<!-- SOCIAL + BACK BUTTON CONTAINER -->
+<div class="social-back-box fade">
+  <button class="back-btn" onclick="window.history.back();">← Back</button>
+  <div class="social-box-content">
+    <span>Connect with me:</span>
+    <div class="social-icons-box">
+      <a href="https://www.facebook.com/myco.vameryvaldez?rdid=CwtdPpbIGZWub7g1&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16jZaBy2g2#" target="_blank"><i class="fab fa-facebook"></i></a>
+    </div>
+  </div>
+</div>
+  </section>
+
+    <footer>
+    &copy; Myco Vamery – Portfolio
+  </footer>
+
+  <!-- PARTICLE SCRIPT -->
+  <script src="particles.js"></script>
+  <script>
+function toggleContent(id) {
+  const content = document.getElementById(id);
+  content.classList.toggle('show');
+}
+</script>
+
+</body>
+</html>

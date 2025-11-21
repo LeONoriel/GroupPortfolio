@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me - John Cedie Rocapor</title>
+  <link rel="stylesheet" href="RocaporStyle.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- PARTICLE BACKGROUND -->
+  <div class="particles"></div>
+
+  <!-- ABOUT ME SECTION -->
+  <section class="about-section">
+    <div class="about-container">
+
+      <!-- LEFT: PROFILE PICTURE -->
+      <div class="about-left">
+        <img src="Picture/Nevado.jpg" alt="John Cedie Rocapor" class="about-img">
+      </div>
+
+      <!-- RIGHT: INFO -->
+      <div class="about-right">
+        <p><strong>Member</strong></p>
+        <h1>Noriel Nevado</h1>
+        
+        <div class="info-box interactive">
+  <h2 onclick="toggleContent('intro')">About Me ▼</h2>
+  <div class="info-content" id="intro">
+    <p>Hello! My name is Noriel Nevado. I play basketball when it's afternoon sometime in the morning playing with my cousin. i play too a online games like ML, CODM, PUBG. </p>
+  </div>
+</div>
+
+<!-- SKILLS BOX -->
+<div class="info-box interactive">
+  <h2 onclick="toggleContent('skills')">My Skills ▼</h2>
+  <div class="info-content" id="skills">
+    <ul>
+      <li>Playing Online Games</li>
+      <li>Basketball</li>
+      <li>Badminton</li>
+    </ul>
+  </div>
+</div>
+
+       
+<!-- SOCIAL + BACK BUTTON CONTAINER -->
+<div class="social-back-box fade">
+  <button class="back-btn" onclick="window.history.back();">← Back</button>
+  <div class="social-box-content">
+    <span>Connect with me:</span>
+    <div class="social-icons-box">
+      <a href="https://www.facebook.com/NorielMarkie" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/norielmarkie?igsh=ZXB4OXZ0Ynl2dzlp" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</div>
+  </section>
+
+    <footer>
+    &copy; Noriel Nevado – Portfolio
+  </footer>
+
+  <!-- PARTICLE SCRIPT -->
+  <script src="particles.js"></script>
+  <script>
+function toggleContent(id) {
+  const content = document.getElementById(id);
+  content.classList.toggle('show');
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me - John Cedie Rocapor</title>
+  <link rel="stylesheet" href="RocaporStyle.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- PARTICLE BACKGROUND -->
+  <div class="particles"></div>
+
+  <!-- ABOUT ME SECTION -->
+  <section class="about-section">
+    <div class="about-container">
+
+      <!-- LEFT: PROFILE PICTURE -->
+      <div class="about-left">
+        <img src="Picture/Longay.png" alt="John Cedie Rocapor" class="about-img">
+      </div>
+
+      <!-- RIGHT: INFO -->
+      <div class="about-right">
+        <p><strong>Member</strong></p>
+        <h1>Johnrhey Longay</h1>
+        
+        <div class="info-box interactive">
+  <h2 onclick="toggleContent('intro')">About Me ▼</h2>
+  <div class="info-content" id="intro">
+    <p>I'm 19 years old, i pick BSIT course cause my mother always scolded me for being awake late up nights, so she thinks that instead of being like that, she told me to pick IT,  because gadgets surrounds me almost 24 hours. I also like gym. </p>
+  </div>
+</div>
+
+<!-- SKILLS BOX -->
+<div class="info-box interactive">
+  <h2 onclick="toggleContent('skills')">My Skills ▼</h2>
+  <div class="info-content" id="skills">
+    <ul>
+      <li>Chess</li>
+      <li>Games</li>
+      <li>Adventure</li>
+      <li>Music</li>
+      <li>Movies</li>
+    </ul>
+  </div>
+</div>
+   
+<!-- SOCIAL + BACK BUTTON CONTAINER -->
+<div class="social-back-box fade">
+  <button class="back-btn" onclick="window.history.back();">← Back</button>
+  <div class="social-box-content">
+    <span>Connect with me:</span>
+    <div class="social-icons-box">
+      <a href="https://www.facebook.com/bosyllania?mibextid=wwXIfr&rdid=Ow6q5dBDlrIY4nqr&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16WVeZUPrf%2F%3Fmibextid%3DwwXIfr#" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/bosyllania/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</div>
+  </section>
+
+    <footer>
+    &copy; Johnrhey Longay – Portfolio
+  </footer>
+
+  <!-- PARTICLE SCRIPT -->
+  <script src="particles.js"></script>
+  <script>
+function toggleContent(id) {
+  const content = document.getElementById(id);
+  content.classList.toggle('show');
+}
+</script>
+
+</body>
+</html>

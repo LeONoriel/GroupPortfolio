@@ -1,0 +1,232 @@
+/* GENERAL */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, skyblue, gray);
+  color: #fff;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* PARTICLES BACKGROUND */
+.particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+  50% { opacity: 0.7; }
+  100% { transform: translateY(-50px) scale(1); opacity: 0; }
+}
+
+/* ABOUT CONTAINER */
+.about-container {
+  display: flex;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 20px;
+  align-items: flex-start;
+  position: relative;
+  z-index: 1;
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+/* LEFT: PROFILE IMAGE */
+.about-left {
+  flex: 1;
+}
+
+.about-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 3px solid skyblue;
+  object-fit: cover;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* RIGHT: INFO */
+.about-right {
+  flex: 2;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-right h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.about-right p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* INFO BOX INTERACTIVE */
+.info-box.interactive {
+  background: rgba(0,191,255,0.2);
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  cursor: pointer;
+  overflow: hidden;
+}
+
+/* CONTENT HIDDEN INITIALLY */
+.info-content {
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.5s ease;
+}
+
+/* SHOW CONTENT */
+.info-content.show {
+  max-height: 500px; /* enough to fit content */
+  opacity: 1;
+  transform: translateY(0);
+}
+/* SOCIAL MEDIA BOX WRAPPER */
+.social-box {
+  margin-top: 20px;
+  display: inline-block; /* shrink to content */
+  padding: 10px 15px;
+  background: rgba(0,191,255,0.2);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  opacity: 0;
+  animation: fadeIn 1s forwards 0.5s;
+}
+
+/* CONTENT INSIDE BOX */
+.social-box-content {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between text and icons */
+}
+
+* CONTAINER FOR BACK + SOCIAL */
+.social-back-box {
+  display: flex;
+  justify-content: space-between; /* back left, social right */
+  align-items: center;
+  margin-top: 20px;
+  padding: 10px 15px;
+  background: rgba(0,191,255,0.2);
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  opacity: 0;
+  animation: fadeIn 1s forwards 0.5s;
+}
+
+/* BACK BUTTON */
+.social-back-box .back-btn {
+  background: transparent; /* transparent inside box */
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 5px 15px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.social-back-box .back-btn:hover {
+  background: #00bfff;
+  transform: scale(1.1);
+}
+
+/* SOCIAL ICONS INSIDE SAME BOX */
+.social-back-box .social-box-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ICONS */
+.social-back-box .social-icons-box {
+  display: flex;
+  gap: 10px;
+}
+
+.social-back-box .social-icons-box a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  font-size: 18px;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.social-back-box .social-icons-box a:hover {
+  background: #00bfff;
+  transform: scale(1.3) rotate(10deg);
+  color: #fff;
+}
+
+/* FADE-IN ANIMATION */
+.fade {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* FLOATING IMAGE */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+
+/* Wrap the about page in a flex column */
+.about-section {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full viewport height */
+}
+
+/* Make container grow naturally */
+.about-container {
+  flex: 1; /* takes available space */
+}
+
+/* Footer always below content */
+footer {
+  background-color: #333;
+  text-align: center;
+  padding: 20px 0;
+  color: #fff;
+  margin-top: auto; /* pushes footer below content */
+  width: 100%;
+  box-sizing: border-box;
+}
